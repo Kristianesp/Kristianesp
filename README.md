@@ -53,7 +53,6 @@ Juegos para navegador · apps de escritorio en Rust · Android y Android TV · p
 
 - **Office of Stars** — Gestor de agentes de programación con forma de oficina en pixel-art: cada personaje es un agente (motor, modelo, carpeta y permisos) y sus subagentes orbitan a su alrededor. Arte original generado por código e iluminado en WebGL 2 a 60 fps.
 - **IDOL 3D Local** — Estudio local de generación de imagen, vídeo y música sobre ComfyUI en la GPU de casa, con servidor MCP para usarlo desde asistentes.
-- **Radar de mercados en modo simulado** — Canal de exploración → filtros → riesgo → ejecutor en papel; sin operaciones reales. *Python.*
 
 ## 🔐 Infraestructura y seguridad
 
