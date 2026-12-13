@@ -30,7 +30,7 @@
 <img src="assets/tv.jpg" width="32%" alt="Kristianesp TV: reproductor de listas IPTV para Android TV y Windows">
 <img src="assets/launcher.jpg" width="32%" alt="Launcher ligero y sin anuncios para Google TV">
 <img src="assets/browkser.jpg" width="32%" alt="BrowKser: navegador propio en Rust con poco consumo de RAM">
-<img src="assets/idol.jpg" width="32%" alt="IDOL 3D Local: generación local de imagen, vídeo y música">
+<img src="assets/idol.jpg" width="32%" alt="Generador AI Local: imágenes, vídeos, 3D, música, voces y flujos completos desde un mismo sitio">
 <img src="assets/xperia.jpg" width="32%" alt="Xperia Play en modo consola con launcher propio">
 <img src="assets/vballport.jpg" width="32%" alt="V-Ball: Beach Volley Heroes, port nativo experimental a Windows">
 </p>
@@ -76,7 +76,7 @@
 **IA y agentes**
 
 - **Office of Stars** — Gestor de agentes de programación con forma de oficina en pixel-art: cada personaje es un agente (motor, modelo, carpeta y permisos) y sus subagentes orbitan a su alrededor. Arte original generado por código e iluminado en WebGL 2 a 60 fps.
-- **IDOL 3D Local** — Estudio local de generación de imagen, vídeo y música sobre ComfyUI en la GPU de casa, con servidor MCP para usarlo desde asistentes.
+- **Generador AI Local** — Estudio de IA generativa que corre en la GPU de casa: imágenes, vídeos, 3D, música, voces y flujos completos desde un mismo sitio, con servidor MCP para usarlo desde asistentes. *ComfyUI.*
 
 </details>
 
