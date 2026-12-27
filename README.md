@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-<b>Lo último de VBALL (0.5.64):</b> las 20 ultis, personajes e intro nuevos, límite de FPS y descarga para Windows.<br>
+<b>Lo último de VBALL (0.5.65):</b> la Playa tropical, rehecha con olas, viento y grada llena. En camino, un estadio en la playa.<br>
 <b>En camino:</b> pistas rehechas con más detalle y público nuevo.<br>
 <a href="https://www.kristianesp.com/vball/"><b>▶ Jugar en el navegador</b></a> · <a href="https://www.kristianesp.com/vball/#descargas">Descargar para Windows y Android</a> · <a href="https://www.kristianesp.com/vball/#novedades">Novedades</a>
 </p>
