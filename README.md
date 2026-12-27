@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-<b>Lo último de VBALL (0.5.68):</b> en el navegador, menús al instante y resoluciones de hasta 4K sin tirones; el Estadio de la playa, pista nueva con dos gradas llenas frente al mar, y un modo gráfico para aparatos modestos.<br>
+<b>Lo último de VBALL (0.5.69):</b> calidad Ultra en Windows, con rayos de sol y focos en el aire, contraluz, reflejos y FSR; en el navegador, menús al instante y hasta 4K sin tirones; el Estadio de la playa, pista nueva con dos gradas llenas frente al mar, y un modo gráfico para aparatos modestos.<br>
 <b>En camino:</b> pistas rehechas con más detalle y público nuevo.<br>
 <a href="https://www.kristianesp.com/vball/"><b>▶ Jugar en el navegador</b></a> · <a href="https://www.kristianesp.com/vball/#descargas">Descargar para Windows y Android</a> · <a href="https://www.kristianesp.com/vball/#novedades">Novedades</a>
 </p>
