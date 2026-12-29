@@ -7,12 +7,12 @@
 <p align="center">
 <a href="https://www.kristianesp.com/vball/"><img src="assets/vball-ultis.jpg" width="49%" alt="Una ulti por personaje: llena la barra y suelta un tiburón, la luna o un lobo."></a>
 <a href="https://www.kristianesp.com/vball/#equipos"><img src="assets/vball-personajes.jpg" width="49%" alt="Veinte personajes en diez parejas; tres son secretas y se ganan en el Torneo."></a>
-<a href="https://www.kristianesp.com/vball/"><img src="assets/vball-partido.jpg" width="49%" alt="Pistas con vida propia: la Azotea pop, con su concierto, drones y palomas con gafas de sol."></a>
+<a href="https://www.kristianesp.com/vball/"><img src="assets/vball-partido.jpg" width="49%" alt="Pistas con vida propia: el Puerto industrial, con concierto en el muelle y un carguero con cresta."></a>
 <a href="https://www.kristianesp.com/vball/#modos"><img src="assets/vball-modos.jpg" width="49%" alt="Torneo, Historia y progreso: logros, retos, pase de temporada, anillos y skins."></a>
 </p>
 
 <p align="center">
-<b>Lo último de VBALL (0.5.71):</b> dos pistas rehechas, el Templo del lago y la Azotea pop, con su concierto, drones y palomas con gafas de sol; en Android, el juego avisa cuando hay versión nueva y se actualiza desde el menú; en la web, cada personaje abre su ficha con su ulti en vídeo; calidad Ultra en Windows, con rayos de sol, reflejos y FSR; en el navegador, menús al instante y hasta 4K sin tirones, y un modo gráfico para aparatos modestos.<br>
+<b>Lo último de VBALL (0.5.72):</b> tres pistas rehechas: el Puerto industrial, con concierto en el muelle y un carguero con cresta; la Playa de feria, convertida en festival de cine; y la Isla volcánica, con velada de lucha libre y un volcán que estornuda lava. Además, actualizaciones desde el menú en Android, calidad Ultra en Windows y fichas de personaje con su ulti en vídeo en la web.<br>
 <b>En camino:</b> pistas rehechas con más detalle y público nuevo.<br>
 <a href="https://www.kristianesp.com/vball/"><b>▶ Jugar en el navegador</b></a> · <a href="https://www.kristianesp.com/vball/#descargas">Descargar para Windows y Android</a> · <a href="https://www.kristianesp.com/vball/#novedades">Novedades</a>
 </p>
