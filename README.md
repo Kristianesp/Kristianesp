@@ -2,7 +2,7 @@
 
 <img src="assets/h-juegos.png" width="100%" alt="Juegos: jugables desde el navegador">
 
-<a href="https://www.kristianesp.com/vball/"><img src="assets/vball.jpg" width="100%" alt="VBALL, en desarrollo: vóley playa arcade 2 contra 2 hecho en Godot 4, con veinte personajes, diez pistas y una ulti para cada uno. Pulsa para jugar en el navegador."></a>
+<a href="https://www.kristianesp.com/vball/"><img src="assets/vball.jpg" width="100%" alt="VBALL, en desarrollo: vóley playa arcade 2 contra 2 hecho en Godot 4, con veinte personajes, doce pistas y una ulti para cada uno. Pulsa para jugar en el navegador."></a>
 
 <p align="center">
 <a href="https://www.kristianesp.com/vball/"><img src="assets/vball-ultis.jpg" width="49%" alt="Una ulti por personaje: llena la barra y suelta un tiburón, la luna o un lobo."></a>
@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-<b>Lo último de VBALL (0.5.74):</b> letras de los menús arregladas a más de 720p y pantalla completa en Windows con Ctrl + Intro o desde Ajustes. Antes, dos pistas rehechas: el Paseo marítimo, con un faro que es un helado gigante y banda municipal; y la Playa de Levante, un día de viento con arcoíris y castillo de arena. Ya están rehechas las diez pistas que había. Además, actualizaciones desde el menú en Android, calidad Ultra en Windows y fichas de personaje con su ulti en vídeo en la web.<br>
-<b>En camino:</b> dos pistas nuevas, para que cada equipo tenga la suya.<br>
+<b>Lo último de VBALL (0.5.75):</b> dos pistas nuevas que se descubren jugando. Ya hay doce, y cada equipo tiene la suya: la Historia y el Torneo te llevan a casa de cada rival. En la web, cada pista tiene su tráiler, y la intro y el vídeo de la portada están regrabados. Además, pantalla completa y calidad Ultra en Windows, actualizaciones desde el menú en Android y fichas de personaje con su ulti en vídeo.<br>
+<b>En camino:</b> animaciones más naturales en remates, recepciones y planchas.<br>
 <a href="https://www.kristianesp.com/vball/"><b>▶ Jugar en el navegador</b></a> · <a href="https://www.kristianesp.com/vball/#descargas">Descargar para Windows y Android</a> · <a href="https://www.kristianesp.com/vball/#novedades">Novedades</a>
 </p>
 
@@ -56,7 +56,7 @@
 
 | Proyecto | Qué es | Tecnología | |
 |---|---|---|---|
-| **VBALL** *(en desarrollo)* | Vóley playa arcade 2 contra 2 en 3D: veinte personajes con su propia ulti animada, diez pistas, Torneo, modo Historia, logros, pase y tienda de aspectos. Teclado, mando y táctil, en navegador, Windows y Android. | Godot 4 · GDScript · Blender | [▶ Jugar](https://www.kristianesp.com/vball/) |
+| **VBALL** *(en desarrollo)* | Vóley playa arcade 2 contra 2 en 3D: veinte personajes con su propia ulti animada, doce pistas, Torneo, modo Historia, logros, pase y tienda de aspectos. Teclado, mando y táctil, en navegador, Windows y Android. | Godot 4 · GDScript · Blender | [▶ Jugar](https://www.kristianesp.com/vball/) |
 | **SNAKE.BITE** | Serpientes multijugador en HTML5 con salas privadas en tiempo real, perfiles y power-ups. También en APK para Android. | JavaScript · PixiJS · WebSocket · Docker | [▶ Jugar](https://serpientes.kristianesp.com) |
 | **K'world Soccer 2026** | Fútbol arcade 5 contra 5 frente a la IA: césped, fútbol sala con vallas y entrenamiento libre. Teclado + ratón o mando. | JavaScript · Phaser 3 | [▶ Jugar](https://www.kristianesp.com/juego/) |
 | **V-Ball: Beach Volley Heroes · port nativo** | Port experimental a Windows del clásico de PSX mediante recompilación estática: 1080p interno, geometría de precisión, vista panorámica y filtros CRT. Necesita el disco original. | C · PSXRecomp | privado |
