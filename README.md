@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-<b>Lo último de VBALL (0.5.73):</b> dos pistas rehechas: el Paseo marítimo, con un faro que es un helado gigante y banda municipal; y la Playa de Levante, un día de viento con arcoíris y castillo de arena. Ya están rehechas las diez pistas que había. Además, actualizaciones desde el menú en Android, calidad Ultra en Windows y fichas de personaje con su ulti en vídeo en la web.<br>
+<b>Lo último de VBALL (0.5.74):</b> letras de los menús arregladas a más de 720p y pantalla completa en Windows con Ctrl + Intro o desde Ajustes. Antes, dos pistas rehechas: el Paseo marítimo, con un faro que es un helado gigante y banda municipal; y la Playa de Levante, un día de viento con arcoíris y castillo de arena. Ya están rehechas las diez pistas que había. Además, actualizaciones desde el menú en Android, calidad Ultra en Windows y fichas de personaje con su ulti en vídeo en la web.<br>
 <b>En camino:</b> dos pistas nuevas, para que cada equipo tenga la suya.<br>
 <a href="https://www.kristianesp.com/vball/"><b>▶ Jugar en el navegador</b></a> · <a href="https://www.kristianesp.com/vball/#descargas">Descargar para Windows y Android</a> · <a href="https://www.kristianesp.com/vball/#novedades">Novedades</a>
 </p>
