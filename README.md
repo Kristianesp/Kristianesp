@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-<b>Lo último de VBALL (0.5.75):</b> dos pistas nuevas que se descubren jugando. Ya hay doce, y cada equipo tiene la suya: la Historia y el Torneo te llevan a casa de cada rival. En la web, cada pista tiene su tráiler, y la intro y el vídeo de la portada están regrabados. Además, pantalla completa y calidad Ultra en Windows, actualizaciones desde el menú en Android y fichas de personaje con su ulti en vídeo.<br>
-<b>En camino:</b> animaciones más naturales en remates, recepciones y planchas.<br>
+<b>Lo último de VBALL (0.5.77):</b> el salto de bloqueo sale al instante, saltos, remates y planchas se ven más naturales y sin deslizarse, cada personaje tiene remates propios y la intro de la web está regrabada con las animaciones nuevas.<br>
+<b>En camino:</b> un repaso a los golpes especiales y los supertiros.<br>
 <a href="https://www.kristianesp.com/vball/"><b>▶ Jugar en el navegador</b></a> · <a href="https://www.kristianesp.com/vball/#descargas">Descargar para Windows y Android</a> · <a href="https://www.kristianesp.com/vball/#novedades">Novedades</a>
 </p>
 
